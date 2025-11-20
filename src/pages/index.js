@@ -4,13 +4,7 @@ import { enableValidation, settings } from "../scripts/validate.js";
 import Api from "../Utils/Api.js";
 import { setButtonText, setButtonTextDelete } from "../Utils/Helpers.js";
 
-const api = new Api({
-  baseUrl: "https://around-api.en.tripleten-services.com/v1",
-  headers: {
-    authorization: "db10c0e2-8361-46ea-9828-124b832f271b",
-    "Content-Type": "application/json",
-  },
-});
+
 
 api
   .getAppInfo()
